@@ -10,5 +10,4 @@ The bible is weirder than you remember.
 
 ## Repositories
 
-- [the-book-of-we.github.io](https://github.com/the-book-of-we/the-book-of-we.github.io)
 - [we-the-nameless](https://github.com/the-book-of-we/we-the-nameless)
